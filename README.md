@@ -19,6 +19,15 @@
 - 顾客切换订单会保留各自制作进度；刷新/重开页面可续上当班剩余时间、订单和手上配料。
 - 汉堡预览按实际上下层方向竖向堆叠；清空按钮明确提示已消耗配料不退回。
 
+## 本地 Joke Bear 素材
+
+按项目本地素材目录接入了透明 PNG 贴图：
+
+- 源目录：[M-projects/CC/小红书/jokebear-ref](../../CC/小红书/jokebear-ref)
+- 主理熊来源：`line-stickers/custom16024/253818607.png`，提取其中不含文字的熊形象为 `assets/jokebear-local.png`。
+- 后厨装饰来源：`bears/custom16024/253818624.png`，裁切为 `assets/jokebear-nap.png`。
+- 旧版官方商品照仍保留在 `assets/joke-bear-original.jpg`、`assets/pug-original.jpg`、`assets/mogura-original.jpg` 作为对照；当前游戏主理熊与 Joke Bear 顾客头像改用本地贴图。
+
 ## Joke Bear 与朋友主题
 
 餐厅主理熊及来访顾客使用从 **Nagano Characters 官方商店**取得的常规款商品照片裁切：Joke Bear、Pug、Mogura Croquette。来源产品页：[Joke Bear](https://nagano-market.jp/en/products/4571609406938)、[Pug](https://nagano-market.jp/en/products/4582662915008)、[Mogura Croquette](https://nagano-market.jp/en/products/4582662942820)；角色分类见 [官方角色分类](https://nagano-market.jp/en/collections)。
